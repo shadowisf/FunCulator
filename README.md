@@ -8,6 +8,8 @@ Made by James Cedric Baisus, Les Paul Ranalan, Mark Andrew and Anvin Tom.
 
 ![FunCulator](https://github.com/shadowisf/PixelCalculator/assets/97739695/f1be0274-e259-498c-a1fc-04e66e70832f)
 
+<br>
+
 ## What it does
 
 **Start → Login → Menu.** Click **START** on the loading screen and log in (username `admin`, password `admin`). The menu then opens each calculator, and every calculator has a **BACK** button to return to it. **LOGOUT** goes back to the login screen.
@@ -24,6 +26,8 @@ Made by James Cedric Baisus, Les Paul Ranalan, Mark Andrew and Anvin Tom.
 | **Shapes**           | Area, perimeter and volume for a square, circle, rectangle and triangle                          |
 
 > Some answers are wrong, mainly in **Shapes**, which mixes up 2D and 3D formulas (the square's "area" is a cube's surface area, for example). Large inputs to Factorial and Fibonacci overflow. Treat the results as a class project, not a reference.
+
+<br>
 
 ## Tech stack
 
@@ -55,6 +59,8 @@ FunCulator/
 Each screen is its own class with a `main` method that opens its own window, so any screen can be started on its own. Images are loaded from the classpath (`/calculator/...`).
 
 The login is only a welcome screen: the username and password are written in `Login.java`, and running `Menu.java` skips it.
+
+<br>
 
 ## Running it locally
 
